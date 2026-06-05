@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.env
+.env.*
+venv/
+env/
+.venv/
+.pip-wheel-metadata/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# IDEs
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary
+*.log
+*.sqlite3
+
+# Backend specifics
+backend/__pycache__/
+
+# Frontend specifics
+frontend/node_modules/
+frontend/dist/
+
+# local env files
+.env.local
+
+# coverage
+htmlcov/
+coverage/
